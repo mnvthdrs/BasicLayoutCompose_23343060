@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BasicLayoutCompose</string>
+    <string name="ab1_inversions" />
+    <string name="fc2_nature_meditations" />
+    <string name="align_your_body" />
+    <string name="favorite_collections" />
+    <string name="placeholder_search" />
+</resources>
